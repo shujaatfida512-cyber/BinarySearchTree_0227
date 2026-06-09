@@ -37,7 +37,7 @@ public:
 		newNode->rightchild = NULL;
 
 		Node* parent = NULL;
-
+		Node* currentNode = NULL;
 	}
 };
 
