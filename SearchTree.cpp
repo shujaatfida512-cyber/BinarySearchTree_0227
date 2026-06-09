@@ -39,6 +39,7 @@ public:
 		Node* parent = NULL;
 		Node* currentNode = NULL;
 
+		search(element, parent, currentNode);
 
 		if (parent == NULL)
 		{
@@ -54,6 +55,11 @@ public:
 		{
 			parent->rightchild = newNode;
 		}
+	}
+
+	void search(string element, Node*& parent, Node*& currentNode)
+	{
+
 	}
 };
 
