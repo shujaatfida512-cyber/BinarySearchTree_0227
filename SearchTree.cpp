@@ -38,6 +38,13 @@ public:
 
 		Node* parent = NULL;
 		Node* currentNode = NULL;
+
+
+		if (parent == NULL)
+		{
+			ROOT = newNode;
+			return;
+		}
 	}
 };
 
