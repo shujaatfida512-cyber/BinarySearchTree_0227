@@ -91,7 +91,7 @@ public:
 
 	void preorder(Node* ptr)
 	{
-		if (ROOT = NULL)
+		if (ROOT == NULL)
 		{
 			cout << "Tree is empty" << endl;
 			return;
@@ -107,7 +107,7 @@ public:
 
 	void postorder(Node* ptr)
 	{
-		if (ROOT = NULL)
+		if (ROOT == NULL)
 		{
 			cout << "Tree is empty" << endl;
 			return;
@@ -181,6 +181,7 @@ int main()
 		}
 		}
 	}
+	return 0;
 }
 
 
